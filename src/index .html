@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Anas DEV</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+      @import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap");
+
+      body {
+        font-family: "Cairo", sans-serif;
+      }
+
+      @keyframes scroll-left {
+        0% {
+          transform: translateX(100%);
+        }
+        100% {
+          transform: translateX(-100%);
+        }
+      }
+      .scroll-marquee {
+        overflow: hidden;
+        background: #000;
+      }
+      .scroll-marquee .track {
+        display: inline-block;
+        white-space: nowrap;
+        animation: scroll-left 12s linear infinite;
+      }
+
+      .outer-rounded {
+        border-radius: 28px;
+      }
+      .card-radius {
+        border-radius: 18px;
+      }
+    </style>
+</head>
+<body class="bg-[9A9A9A]">
+<!-- Announcement Bar -->    <section>
+      <div
+        class="scroll-marquee py-2 text-center"
+        role="region"
+        aria-label="Site announcements"
+      >
+        <div class="max-w-[1440px ] mx-auto px-4">
+          <div class="track text-white">
+            <span>Free shipping on orders over $50! Limited time offer.</span>
+            <span class="mx-6"
+              >Sign up and get 20% off to your first order.
+              <a href="/src/index3.html" class="underline text-white ml-2"
+                >Sign Up</a
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+<nav class="sticky top-0 z-50 bg-white shadow">
+<div class="container mx-auto flex items-center justify-between p-4">
+<div class="text-2xl font-bold text-gray-800">Anas Dev</div>
+<label class="lg:hidden cursor-pointer" for="menu-toggle">Menu Toggle</label>
+<input class="hidden peer" id="menu-toggle" type="checkbox" aria-label="Toggle navigation menu"/>
+
+</label>
+<div class="hidden lg:flex justify-center">
+<ul class="flex gap-10">
+<li><a class="text-black" href="#">Shop</a></li>
+<li><a class="text-black" href="#">On Sale</a></li>
+<li><a class="text-black" href="#">New Arrivals</a></li>
+<li><a class="text-black" href="#">On Sale</a></li>
+</ul>
+</div>
+<div class="hidden lg:block">
+<form class="relative">
+<button class="absolute left-3 top-1/2 -translate-y-1/2" type="submit">
+<img alt="Search" class="w-4 h-4" src="../img/Vector.svg"/>
+</button>
+<input class="w-full lg:w-[577px] h-[48px] bg-gray-100 rounded-full py-2 pl-10 pr-4 focus:outline-none focus:ring-2" placeholder="Search for products..." type="text"/>
+</form>
+</div>
+<div class="flex items-center gap-6">
+<a href="#"><img alt="Cart" class="w-6 h-6" src="../img/Vector (1).svg"/></a>
+<a href="#"><img alt="User" class="w-6 h-6" src="../img/Frame.svg"/></a>
+</div>
+</div>
+<div class="peer-checked:block hidden bg-gray-900 text-white lg:hidden">
+<ul class="flex flex-col items-center gap-4 py-4">
+<li><a class="hover:text-gray-300" href="#">Shop</a></li>
+<li><a class="hover:text-gray-300" href="#">On Sale</a></li>
+<li><a class="hover:text-gray-300" href="#">New Arrivals</a></li>
+<li><a class="hover:text-gray-300" href="#">On Sale</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- Navigation -->
+<!-- <section>
+<div class="max-w-[1440px ] bg-white mx-auto px-4 sm:px-6 lg:px-20">
+<div class="flex flex-wrap items-center justify-between py-4 lg:py-8">
+<!-- Logo -->
+<!-- <h1 class="text-black font-cairo text-2xl sm:text-3xl lg:text-4xl">
+<span>SHOP.CO</span>
+</h1> -->
+<!-- Desktop Menu -->
+<!-- <div class="hidden lg:flex justify-center">
+<ul>
+<li class="gap-10 flex">
+<a class="text-black ml-2" href="#">Shop</a>
+<a class="text-black ml-2" href="#">On Sale</a>
+<a class="text-black ml-2" href="#">New Arrivals</a>
+<a class="text-black ml-2" href="#">On Sale</a>
+</li>
+</ul>
+</div> -->
+<!-- Search Bar -->
+<!-- <div class="w-full lg:w-auto order-last lg:order-none mt-4 lg:mt-0">
+<form class="relative max-w-full lg:max-w-sm">
+<button aria-label="Search" class="absolute left-3 top-1/2 -translate-y-1/2 text-white p-1 rounded-full" type="submit">
+<img alt="Search" class="w-4 h-4 overflow-hidden" src="/Vector.svg"/>
+</button>
+<input aria-label="Search" class="w-full lg:w-[577px] h-[48px] bg-gray-100 placeholder-gray-400 text-black rounded-full py-2 pl-10 pr-4 border border-transparent focus:outline-none focus:ring-2" placeholder="Search for products..." type="email"/>
+</form>
+</div> -->
+<!-- Icons -->
+<!-- <div class="flex items-center lg:gap-10 gap-6 ml-12 lg:mt-0">
+<a class="" href="#"><img alt="Cart" class="w-6 h-6 group-hover:scale-100" src="/Vector (1).svg"/></a>
+<a class="" href="#"><img alt="User" class="w-6 h-6" src="/Frame.svg"/></a>
+</div>
+</div>
+</div>
+</section> --> 
+<!-- Hero Section -->
+<section class="bg-cover bg-center">
+<div class="max-w-[1440px ] bg-[url('../img/Rectangle-2.png')] bg-no-repeat bg-cover bg-[position:80%_center] min-h-[400px] sm:min-h-[500px] lg:h-[663px] mx-auto px-4 sm:px-8 lg:px-20 py-8 sm:py-12 lg:py-20">
+<h1 class="text-black text-3xl sm:text-4xl lg:text-6xl font-cairo font-bold">
+          FIND CLOTHES
+        </h1>
+<h1 class="text-black text-3xl sm:text-4xl lg:text-6xl font-cairo font-bold">
+          THAT MATCHES
+        </h1>
+<h1 class="text-black text-3xl sm:text-4xl lg:text-6xl font-cairo font-bold">
+          YOUR STYLE
+        </h1>
+<p class="mt-3 sm:mt-5 text-[#000000] text-sm sm:text-base">
+          Browse through our diverse range of meticulously crafted garments,
+          designed
+        </p>
+<p class="text-[#000000] text-sm sm:text-base">
+          to bring out your individuality and cater to your sense of style.
+        </p>
+<button class="group/button w-[180px] sm:w-[210px] relative inline-flex items-center justify-center overflow-hidden rounded-full mt-5 sm:mt-7 bg-black backdrop-blur-lg px-6 py-2 text-base font-semibold text-white transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-xl hover:shadow-gray-600/50 border border-white/20">
+<span class="text-base sm:text-lg">Shop Now</span>
+<div class="absolute inset-0 flex h-full w-full justify-center [transform:skew(-13deg)_translateX(-100%)] group-hover/button:duration-1000 group-hover/button:[transform:skew(-13deg)_translateX(100%)]">
+<div class="relative h-full w-10 bg-gray-100"></div>
+</div>
+</button>
+<!-- Stats -->
+<div class="flex gap-4 sm:gap-8 flex-wrap justify-start items-start mt-8 sm:mt-10">
+<div>
+<h1 class="text-black text-3xl sm:text-4xl lg:text-6xl font-cairo font-bold self-start">
+              200+
+            </h1>
+<p class="text-[#000000] mt-2 text-xs sm:text-sm">
+              International Brands
+            </p>
+</div>
+<div class="border-l border-r border-[#D9D9D9] px-4 sm:px-8 lg:px-10">
+<h1 class="text-black text-3xl sm:text-4xl lg:text-6xl font-cairo font-bold self-start">
+              2,000+
+            </h1>
+<p class="text-[#000000] mt-2 text-xs sm:text-sm">
+              High-Quality Products
+            </p>
+</div>
+<div>
+<h1 class="text-black text-3xl sm:text-4xl lg:text-6xl font-cairo font-bold self-start">
+              30,000+
+            </h1>
+<p class="text-[#000000] mt-2 text-xs sm:text-sm">
+              Happy Customers
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Brands Section -->
+<section>
+<div class="max-w-[1440px ] min-h-[100px] lg:h-[122px] bg-black mx-auto flex flex-wrap justify-center items-center text-xl sm:text-2xl lg:text-4xl gap-8 sm:gap-16 lg:gap-40 px-4 py-6 lg:py-0">
+<h1 class="text-white">VERSACE</h1>
+<h1 class="text-white">ZARA</h1>
+<h1 class="text-white">GUCCL</h1>
+<h1 class="text-white">PRADA</h1>
+<h1 class="text-white">CALVIN KLEIN</h1>
+</div>
+</section>
+<!-- New Arrivals -->
+<section>
+
+<section>
+  <div class="max-w-[1440px]  bg-white mx-auto flex justify-center items-center py-12 sm:py-16 lg:py-28">
+    <h1 class="text-black text-2xl sm:text-3xl lg:text-4xl font-cairo font-bold">
+      NEW ARRIVALS
+    </h1>
+  </div>
+
+  <div class="max-w-[1440px] mx-auto px-4">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 lg:gap-10 justify-items-center">
+      
+      <!-- Product 1 -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+          <img src="../img/image 7.png" alt="Product 1"
+          class="w-full max-w-[295px] h-auto aspect-square rounded-lg object-cover mb-3" />
+        <p class="font-bold text-xs sm:text-sm lg:text-base">T-SHIRT WITH TAPE DETAILS</p>
+        <div class="flex items-center justify-center lg:justify-start gap-1 my-2">
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 5.svg" class="w-4 h-4" alt="" />
+          <p class="ml-1 text-sm">4.5/5</p>
+        </div>
+        <h6 class="font-bold text-lg sm:text-xl">$120</h6>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+          <img src="../img/Frame 33.png" alt="Product 2"
+          class="w-full max-w-[295px] h-auto aspect-square rounded-lg object-cover mb-3" />
+        <p class="font-bold text-xs sm:text-sm lg:text-base">SKINNY FIT JEANS</p>
+        <div class="flex items-center justify-center lg:justify-start gap-1 my-2">
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 5.svg" class="w-4 h-4" alt="" />
+          <p class="ml-1 text-sm">3.5/5</p>
+        </div>
+        <h6 class="font-bold text-lg sm:text-xl">$240</h6>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+          <img src="../img/image 9.png" alt="Product 3"
+          class="w-full max-w-[295px] h-auto aspect-square rounded-lg object-cover mb-3" />
+        <p class="font-bold text-xs sm:text-sm lg:text-base">CHECKERED SHIRT</p>
+        <div class="flex items-center justify-center lg:justify-start gap-1 my-2">
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 5.svg" class="w-4 h-4" alt="star" />
+          <p class="ml-1 text-sm">4.5/5</p>
+        </div>
+        <h6 class="font-bold text-lg sm:text-xl">$180</h6>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+          <img src="../img/image 10.png" alt="Product 4"
+          class="w-full max-w-[295px] h-auto aspect-square rounded-lg object-cover mb-3" />
+        <p class="font-bold text-xs sm:text-sm lg:text-base">SLEEVE STRIPED T-SHIRT</p>
+        <div class="flex items-center justify-center lg:justify-start gap-1 my-2">
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 5.svg" class="w-4 h-4" alt="star" />
+          <p class="ml-1 text-sm">4.5/5</p>
+        </div>
+        <h6 class="font-bold text-lg sm:text-xl">$130</h6>
+      </div>
+    </div>
+
+    <div class="flex justify-center mt-8 sm:mt-10 items-center">
+      <button
+  class="cursor-pointer group relative bg-white hover:bg-zinc-300 w-[218px] h-[52px] text-black font-semibold text-sm px-6 py-3 rounded-full transition-all duration-200 ease-in-out shadow hover:shadow-lg "
+>
+  <div class="relative flex items-center justify-center gap-2">
+    <span class="relative inline-block overflow-hidden">
+      <span
+        class="block transition-transform duration-300 group-hover:-translate-y-full"
+      >
+        View All Products
+      </span>
+      <span
+        class="absolute inset-0 transition-transform duration-300 translate-y-full group-hover:translate-y-0"
+      >
+        Right Now
+      </span>
+    </span>
+
+    <svg
+      class="w-4 h-4 transition-transform duration-200 group-hover:rotate-45"
+      viewBox="0 0 24 24"
+    >
+      <circle fill="currentColor" r="11" cy="12" cx="12"></circle>
+      <path
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        stroke-width="2"
+        stroke="white"
+        d="M7.5 16.5L16.5 7.5M16.5 7.5H10.5M16.5 7.5V13.5"
+      ></path>
+    </svg>
+  </div>
+</button>
+    </div>
+  </div>
+    <div class="max-w-[1440px] mt-7 mx-auto px-4">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 lg:gap-10 justify-items-center">
+      
+      <!-- Product 1 -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+          <img src="../img/image 77.png" alt="Product 1"
+          class="w-full max-w-[295px] h-auto aspect-square rounded-lg object-cover mb-3" />
+        <p class="font-bold text-xs sm:text-sm lg:text-base">T-SHIRT WITH TAPE DETAILS</p>
+        <div class="flex items-center justify-center lg:justify-start gap-1 my-2">
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 5.svg" class="w-4 h-4" alt="" />
+          <p class="ml-1 text-sm">4.5/5</p>
+        </div>
+        <h6 class="font-bold text-lg sm:text-xl">$120</h6>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+          <img src="../img/image 8.png" alt="Product 2"
+          class="w-full max-w-[295px] h-auto aspect-square rounded-lg object-cover mb-3" />
+        <p class="font-bold text-xs sm:text-sm lg:text-base">SKINNY FIT JEANS</p>
+        <div class="flex items-center justify-center lg:justify-start gap-1 my-2">
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="" />
+          <img src="../img/Star 5.svg" class="w-4 h-4" alt="" />
+          <p class="ml-1 text-sm">3.5/5</p>
+        </div>
+        <h6 class="font-bold text-lg sm:text-xl">$240</h6>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+          <img src="../img/image 9.png" alt="Product 3"
+          class="w-full max-w-[295px] h-auto aspect-square rounded-lg object-cover mb-3" />
+        <p class="font-bold text-xs sm:text-sm lg:text-base">CHECKERED SHIRT</p>
+        <div class="flex items-center justify-center lg:justify-start gap-1 my-2">
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 5.svg" class="w-4 h-4" alt="star" />
+          <p class="ml-1 text-sm">4.5/5</p>
+        </div>
+        <h6 class="font-bold text-lg sm:text-xl">$180</h6>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+          <img src="../img/image 100.png" alt="Product 4"
+          class="w-full max-w-[295px] h-auto aspect-square rounded-lg object-cover mb-3" />
+        <p class="font-bold text-xs sm:text-sm lg:text-base">SLEEVE STRIPED T-SHIRT</p>
+        <div class="flex items-center justify-center lg:justify-start gap-1 my-2">
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 1.svg" class="w-4 h-4" alt="star" />
+          <img src="../img/Star 5.svg" class="w-4 h-4" alt="star" />
+          <p class="ml-1 text-sm">4.5/5</p>
+        </div>
+        <h6 class="font-bold text-lg sm:text-xl">$130</h6>
+      </div>
+    </div>
+        <div class="flex justify-center mt-8 sm:mt-10 items-center">
+      <button
+  class="cursor-pointer group relative bg-white hover:bg-zinc-300 w-[218px] h-[52px] text-black font-semibold text-sm px-6 py-3 rounded-full transition-all duration-200 ease-in-out shadow hover:shadow-lg "
+>
+  <div class="relative flex items-center justify-center gap-2">
+    <span class="relative inline-block overflow-hidden">
+      <span
+        class="block transition-transform duration-300 group-hover:-translate-y-full"
+      >
+        View All Products
+      </span>
+      <span
+        class="absolute inset-0 transition-transform duration-300 translate-y-full group-hover:translate-y-0"
+      >
+        Right Now
+      </span>
+    </span>
+
+    <svg
+      class="w-4 h-4 transition-transform duration-200 group-hover:rotate-45"
+      viewBox="0 0 24 24"
+    >
+      <circle fill="currentColor" r="11" cy="12" cx="12"></circle>
+      <path
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        stroke-width="2"
+        stroke="white"
+        d="M7.5 16.5L16.5 7.5M16.5 7.5H10.5M16.5 7.5V13.5"
+      ></path>
+    </svg>
+  </div>
+</button>
+
+</section>
+
+
+</div>
+</div>
+</section>
+<!-- Browse by Dress Style -->
+<section>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+<section class="bg-gray-100 outer-rounded p-6 sm:p-8 lg:p-12">
+<h2 class="text-center font-extrabold text-2xl sm:text-3xl lg:text-5xl tracking-tight mb-8">
+            BROWSE BY DRESS STYLE
+          </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+<!-- Casual -->
+<div class="relative card-radius overflow-hidden bg-white shadow-sm h-48 sm:h-56">
+<img alt="Casual" class="absolute right-0 top-0 h-full w-1/2 object-cover object-right" src="../img/image 11.png"/>
+<div class="absolute inset-y-0 left-0 w-1/2 bg-white z-10 p-4 sm:p-6 flex items-start">
+<h3 class="text-xl sm:text-2xl lg:text-3xl font-semibold">
+                  Casual
+                </h3>
+</div>
+</div>
+<!-- Formal -->
+<div class="relative card-radius overflow-hidden bg-white shadow-sm h-48 sm:h-56">
+<img alt="Formal" class="absolute right-0 top-0 h-full w-1/2 object-cover object-right" src="../img/image 13.png"/>
+<div class="absolute inset-y-0 left-0 w-1/2 bg-white z-10 p-4 sm:p-6 flex items-start">
+<h3 class="text-xl sm:text-2xl lg:text-3xl font-semibold">
+                  Formal
+                </h3>
+</div>
+</div>
+<!-- Party -->
+<div class="relative card-radius overflow-hidden bg-white shadow-sm h-48 sm:h-56">
+<img alt="Party" class="absolute right-0 top-0 h-full w-3/4 object-cover object-center" src="../img/image 12.png"/>
+<div class="absolute inset-y-0 left-0 w-1/2 bg-white z-10 p-4 sm:p-6 lg:p-8 flex items-start">
+<h3 class="text-xl sm:text-2xl lg:text-4xl font-semibold">
+                  Party
+                </h3>
+</div>
+</div>
+<!-- Gym -->
+<div class="relative card-radius overflow-hidden bg-white shadow-sm h-48 sm:h-56">
+<img alt="Gym" class="absolute right-0 top-0 h-full w-1/2 object-cover object-right" src="../img/image 14.png"/>
+<div class="absolute inset-y-0 left-0 w-1/2 bg-white z-10 p-4 sm:p-6 flex items-start">
+<h3 class="text-xl sm:text-2xl lg:text-3xl font-semibold">
+                  Gym
+                </h3>
+</div>
+</div>
+</div>
+</section>
+</main>
+</section>
+<style>
+      body {
+        font-family: "Montserrat", ui-sans-serif, system-ui, -apple-system,
+          "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      }
+    </style>
+
+<body class="bg-gray-100 text-gray-800">
+<!-- Container -->
+<div class="max-w-6xl mx-auto px-6 py-12">
+<!-- Section Title -->
+<h2 class="text-4xl md:text-5xl font-extrabold text-center tracking-tight mb-10">
+        OUR HAPPY CUSTOMERS
+      </h2>
+<!-- Testimonials row -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-14">
+<!-- Card 1 -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center space-x-2">
+<!-- stars -->
+<div class="flex text-yellow-400">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+</div>
+</div>
+</div>
+<h3 class="text-lg font-semibold">
+            Sarah M. <span class="text-green-500 ml-2 text-sm">✔</span>
+</h3>
+<p class="text-sm text-gray-500 mt-3">
+            "I'm blown away by the quality and style of the clothes I received
+            from Shop.co. From casual wear to elegant dresses, every piece I've
+            bought has exceeded my expectations."
+          </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center space-x-2">
+<div class="flex text-yellow-400">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+</div>
+</div>
+</div>
+<h3 class="text-lg font-semibold">Alex K.</h3>
+<p class="text-sm text-gray-500 mt-3">
+            "Finding clothes that align with my personal style used to be a
+            challenge until I discovered Shop.co. The range of options they
+            offer is truly remarkable."
+          </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center space-x-2">
+<div class="flex text-yellow-400">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20">
+<path d="M10 1.6l2.5 5.06 5.6.8-4.05 3.94.96 5.57L10 14.9 4 17.0l.96-5.57L1 7.49l5.6-.8L10 1.6z"></path>
+</svg>
+</div>
+</div>
+</div>
+<h3 class="text-lg font-semibold">James L.</h3>
+<p class="text-sm text-gray-500 mt-3">
+            "As someone who's always on the lookout for unique fashion pieces,
+            I'm thrilled to have stumbled upon Shop.co. The selection of clothes
+            is not only diverse but also on-point with the latest trends."
+          </p>
+</div>
+</div>
+<!-- Newsletter large black rounded bar -->
+<div class="relative -mt-6 mb-12">
+<div class="bg-black text-white rounded-2xl p-8 md:p-10 flex flex-col md:flex-row items-center justify-between shadow-lg">
+<div class="max-w-xl text-left mb-6 md:mb-0">
+<h3 class="text-2xl md:text-3xl font-extrabold leading-tight">
+              STAY UPTO DATE ABOUT OUR LATEST OFFERS
+            </h3>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-3 w-full md:w-auto">
+<label class="relative w-full sm:w-80">
+<input class="w-full rounded-full py-3 pl-4 pr-10 text-sm text-gray-800 focus:outline-none" placeholder="Enter your email address" type="email"/>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400">
+<!-- envelope icon -->
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M16 12l-4-2-4 2m8 0v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</span>
+</label>
+<button class="bg-white text-black rounded-full px-6 py-3 text-sm font-semibold">
+              Subscribe to Newsletter
+            </button>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-white rounded-lg border border-gray-200 shadow-sm">
+<div class="p-10">
+<div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+<!-- Brand + small text + social -->
+<div class="md:col-span-2">
+<h4 class="text-2xl font-bold mb-3">SHOP.CO</h4>
+<p class="text-sm text-gray-500 mb-5">
+                We have clothes that suits your style and which you're proud to
+                wear. From women to men.
+              </p>
+<div class="flex items-center gap-3 text-gray-600">
+<!-- social icons (simple circles) -->
+<a aria-label="twitter" class="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center" href="#">
+<svg class="w-4 h-4 text-gray-600" fill="currentColor" viewbox="0 0 24 24">
+<path d="M8 19c7.333 0 11.333-6.083 11.333-11.333v-.516A8.1 8.1 0 0 0 20 5.4a8.15 8.15 0 0 1-2.355.646 4.038 4.038 0 0 0 1.777-2.23 8.086 8.086 0 0 1-2.56.977A4.037 4.037 0 0 0 10.5 8.2a11.45 11.45 0 0 1-8.333-4.222 4.02 4.02 0 0 0 1.25 5.39A4.018 4.018 0 0 1 2 9.7v.05a4.036 4.036 0 0 0 3.236 3.95 4.13 4.13 0 0 1-1.818.07 4.044 4.044 0 0 0 3.772 2.8A8.102 8.102 0 0 1 2 17.5a11.44 11.44 0 0 0 6 1.75"></path>
+</svg>
+</a>
+<a aria-label="facebook" class="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center" href="#">
+<svg class="w-4 h-4 text-gray-600" fill="currentColor" viewbox="0 0 24 24">
+<path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.656 9.128 8.438 9.878v-6.99H7.898V12h2.54V9.797c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.888h-2.33v6.99C18.344 21.128 22 16.991 22 12z"></path>
+</svg>
+</a>
+<a aria-label="instagram" class="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center" href="#">
+<svg class="w-4 h-4 text-gray-600" fill="currentColor" viewbox="0 0 24 24">
+<path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5A4.5 4.5 0 1 0 16.5 13 4.5 4.5 0 0 0 12 8.5zM18 6.5a1 1 0 1 1-1-1 1 1 0 0 1 1 1z"></path>
+</svg>
+</a>
+</div>
+</div>
+<!-- Columns -->
+<div>
+<h5 class="text-sm font-semibold mb-4 text-gray-700">COMPANY</h5>
+<ul class="space-y-3 text-sm text-gray-500">
+<li>About</li>
+<li>Features</li>
+<li>Works</li>
+<li>Career</li>
+</ul>
+</div>
+<div>
+<h5 class="text-sm font-semibold mb-4 text-gray-700">HELP</h5>
+<ul class="space-y-3 text-sm text-gray-500">
+<li>Customer Support</li>
+<li>Delivery Details</li>
+<li>Terms &amp; Conditions</li>
+<li>Privacy Policy</li>
+</ul>
+</div>
+<div>
+<h5 class="text-sm font-semibold mb-4 text-gray-700">FAQ</h5>
+<ul class="space-y-3 text-sm text-gray-500">
+<li>Account</li>
+<li>Manage Deliveries</li>
+<li>Orders</li>
+<li>Payments</li>
+</ul>
+</div>
+<div class="hidden md:block">
+<h5 class="text-sm font-semibold mb-4 text-gray-700">
+                RESOURCES
+              </h5>
+<ul class="space-y-3 text-sm text-gray-500">
+<li>Free eBooks</li>
+<li>Development Tutorial</li>
+<li>How to - Blog</li>
+<li>Youtube Playlist</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-100 mt-8 pt-6 flex flex-col md:flex-row items-center justify-between text-sm text-gray-400">
+<span>Shop.co © 2000-2025, All Rights Reserved</span>
+<div class="flex items-center gap-3 mt-4 md:mt-0">
+<!-- Payment icons placeholders -->
+<img alt="visa" class="h-6" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg"/>
+<img alt="mc" class="h-6" src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg"/>
+<img alt="paypal" class="h-6" src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg"/>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</body></html>
